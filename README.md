@@ -1,4 +1,4 @@
-# Deucarian Viewer Navigation Experience
+# KernKit Viewer Navigation Experience
 
 ## Asset selection and project defaults
 
@@ -14,7 +14,7 @@ and short caller scripts. The sample keeps typed contracts and service setup exp
 components for scene callers.
 
 
-`com.deucarian.viewer-navigation` composes the existing Deucarian camera, Input System,
+`com.deucarian.viewer-navigation` composes the existing KernKit camera, Input System,
 pointer-capture, UI, theming, logging, and diagnostics packages into a canonical viewer
 navigation experience.
 
@@ -41,9 +41,9 @@ toolbar, and an optional six-face view cube. The shared toolbar owns the canonic
 UXML, USS, icon layout, and interactions for Orbit, Fly,
 Recenter, and Top view. Its colors, typography, density,
 active/hover/pressed/focus states, runtime tooltips, and provider style overrides are
-resolved through Deucarian UI and Theming. Its panel-shared movement-key guard keeps
+resolved through KernKit UI and Theming. Its panel-shared movement-key guard keeps
 viewer controls out of focused UI without suppressing accessibility or gamepad focus
-navigation. Deucarian UI exclusively assigns the canonical PanelSettings and semantic
+navigation. KernKit UI exclusively assigns the canonical PanelSettings and semantic
 `PrimaryControls` surface role; this package never creates a private panel or chooses a
 numeric sorting order. The view cube is disabled by default and can be enabled per
 `ViewerNavigationSettings`. It does not own camera math, raw command routing, model
@@ -136,7 +136,7 @@ transition.
 
 ## Installation
 
-Install through the Deucarian Package Installer after the package is listed in the
+Install through KernKit Package Installer after the package is listed in the
 Package Registry. For local development, add the repository as a Unity Package Manager
 file dependency:
 
@@ -155,7 +155,7 @@ It intentionally contains no Report Viewer, Activity Viewer, browser, or backend
 
 ## Editor
 
-Open **Deucarian Control Center > Experience > Viewer Navigation** to inspect or install the scene-level
+Open **KernKits Control Center > Experience > Viewer Navigation** to inspect or install the scene-level
 composition component. The editor surface uses `com.deucarian.editor`.
 
 The embedded preview is interactive in Edit Mode and uses the actual
